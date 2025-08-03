@@ -10,7 +10,8 @@ def index(request):
 
 
 
-
+def hello():
+    return "hello"
 
 # # Pattern Singleton
 # class DbConnection:
