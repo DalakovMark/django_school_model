@@ -11,10 +11,13 @@ class Student(models.Model):
     # id = models.BigAutoField()
     first_name = models.TextField(null = False)
     second_name = models.TextField(null=False)
-    comleted_lessons = models.IntegerField()
+    completed_lessons = models.IntegerField()
     birth_date = models.DateField(null = True)
     avatar = models.ImageField()
     created_at = models.DateTimeField(auto_now_add= True)
     updated_at = models.DateTimeField(auto_now=True)
     course = models.ForeignKey(Course, on_delete=models.SET_NULL, null = True)
+
+    phone_number = models.CharField(null=False)
+
 

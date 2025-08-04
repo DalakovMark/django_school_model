@@ -4,6 +4,7 @@ class Course(models.Model):
     name = models.TextField()
     description = models.TextField()
 
+    learning_plan = models.TextField(null=False)
 
 
 
