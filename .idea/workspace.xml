@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="50d492fe-4fb9-44f5-9aa6-d8878ba2b4d4" name="Changes" comment="add models/views/templates">
-      <change afterPath="$PROJECT_DIR$/main_app/views/homework_querysets.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/dj/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/dj/urls.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_app/models/department.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/department.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_app/models/position.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/position.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main_app/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/urls.py" afterDir="false" />
-    </list>
+    <list default="true" id="50d492fe-4fb9-44f5-9aa6-d8878ba2b4d4" name="Changes" comment="add models/views/templates" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -109,7 +101,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="origin/master" />
+                        <option value="master" />
                       </list>
                     </value>
                   </entry>
