@@ -5,10 +5,34 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="50d492fe-4fb9-44f5-9aa6-d8878ba2b4d4" name="Changes" comment="add models/migrations">
-      <change afterPath="$PROJECT_DIR$/main_app/models/company.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/mixins.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/models/department.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/models/employee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/models/position.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/views/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/views/func_views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main_app/views/generic_views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/employee_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/employee_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/employee_list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/django_project.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/django_project.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dj/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/dj/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dj/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/dj/urls.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_app/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/migrations/0001_initial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/migrations/0002_rename_name_student_first_name_student_second_name.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/migrations/0003_rename_comleted_lessons_student_completed_lessons.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/migrations/0004_company.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/migrations/0005_course_learning_plan_student_phone_number.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/main_app/models/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main_app/models/company.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/company.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_app/models/course.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/course.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main_app/models/student.py" beforeDir="false" afterPath="$PROJECT_DIR$/main_app/models/student.py" afterDir="false" />
     </list>
@@ -20,6 +44,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="HTML File" />
         <option value="Python Script" />
       </list>
     </option>
@@ -31,18 +56,29 @@
   &quot;associatedIndex&quot;: 4
 }</component>
   <component name="ProjectId" id="30lqtH7jOlsmbmFFB9xGa37YSVX" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.manage.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\theko\Desktop\django_project" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -76,6 +112,29 @@
     </task>
     <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="init project" />
